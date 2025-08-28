@@ -87,7 +87,7 @@
         "node": "^10 || ^12"
     },
     "dependencies": {
-        "@plone/volto": "5.7.1"
+        "@plone/volto": "16.34.0"
     },
     "devDependencies": {
         "eslint-plugin-prettier": "3.1.2",
